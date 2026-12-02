@@ -1,0 +1,26 @@
+Column Name,Description,Data Type
+Id,House ID,int64
+MSSubClass,House type,int64
+MSZoning,Zoning type,object
+LotFrontage,Street connected area,float64
+LotArea,Lot size,int64
+Street,Road type,object
+Alley,Alley access,object
+LotShape,Lot shape,object
+LandContour,Land flatness,object
+Utilities,Available utilities,object
+Neighborhood,House location,object
+OverallQual,House quality,int64
+OverallCond,House condition,int64
+YearBuilt,Construction year,int64
+YearRemodAdd,Remodeling year,int64
+TotalBsmtSF,Basement area,int64
+GrLivArea,Living area,int64
+FullBath,Full bathrooms,int64
+BedroomAbvGr,Number of bedrooms,int64
+KitchenAbvGr,Number of kitchens,int64
+GarageCars,Garage capacity,int64
+GarageArea,Garage area,int64
+SaleType,Sale type,object
+SaleCondition,Sale condition,object
+SalePrice,House selling price,int64
